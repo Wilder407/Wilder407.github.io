@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lisa Wilder | ML for Earlier Cancer Detection</title>
+  <title>Lisa Wilder | Machine Learning for Earlier Cancer Detection</title>
   <meta name="description" content="Portfolio of Lisa Wilder: machine learning, image segmentation, and bioinformatics projects.">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -29,13 +29,12 @@
     <section class="hero container">
       <h1>Lisa Wilder</h1>
       <p class="tagline">
-        <!-- TODO: your one-line positioning -->
         Cell biologist turned ML engineer, building models for earlier cancer detection.
       </p>
       <div class="hero-links">
-        <a class="btn" href="assets/Lisa_Wilder_Resume.pdf">Resume</a>
+        <a class="btn" href="assets/Resume_LisaWilder.pdf">Resume</a>
         <a class="btn btn-outline" href="https://github.com/Wilder407">GitHub</a>
-        <a class="btn btn-outline" href="mailto:TODO@email.com">Email</a>
+        <a class="btn btn-outline" href="mailto:lisa.wilder.dev@gmail.com">Email</a>
       </div>
     </section>
 
@@ -46,23 +45,23 @@
 
         <!-- Copy this card for each project -->
         <article class="project-card">
-          <img src="assets/ursa-masks.png" alt="TODO: describe the image, e.g. satellite tile, true mask, predicted mask">
+          <img src="assets/slide12_review_thin_cloud.png" alt="Cloud masking in satellite imagery showing thin clouds, with predicted mask overlaid">
           <div class="project-body">
             <h3>Cloud Masking in Satellite Imagery</h3>
             <p class="project-meta">Python · PyTorch · Segmentation · Team of 7</p>
             <p><!-- TODO: problem + your role + result, 2–3 sentences, include a metric --></p>
             <div class="project-links">
               <a href="projects/cloud-masking.html">Case study</a>
-              <a href="https://github.com/Wilder407/TODO">Code</a>
+              <a href="https://github.com/Wilder407/Ursa-Space-Systems-1D-cloud-detection-in-very-high-resolution-optical-satellite-imagery">Code</a>
             </div>
           </div>
         </article>
 
         <article class="project-card">
-          <img src="assets/event-orchestrator.png" alt="TODO">
+          <img src="assets/event-orchestrator.png" alt="Screenshot of the Event-orchestrator application">
           <div class="project-body">
             <h3>Event-orchestrator <span class="badge">Best Tech, Girl Develop It Hackathon</span></h3>
-            <p class="project-meta">TODO: stack</p>
+            <p class="project-meta">Python · Flask · SQLite · Anthropic API</p>
             <p><!-- TODO --></p>
             <div class="project-links">
               <a href="projects/event-orchestrator.html">Case study</a>
@@ -76,9 +75,9 @@
           <div class="project-body">
             <h3>Needleman-Wunsch Sequence Aligner</h3>
             <p class="project-meta">C++ · Dynamic programming · Bioinformatics</p>
-            <p><!-- TODO --></p>
+            <p>A command-line tool that aligns two DNA or RNA sequences with the Needleman-Wunsch dynamic-programming algorithm. </p>
             <div class="project-links">
-              <a href="https://github.com/Wilder407/TODO">Code</a>
+              <a href="https://github.com/Wilder407/dna-sequencer">Code</a>
             </div>
           </div>
         </article>
@@ -91,28 +90,31 @@
       <h2>Research</h2>
 
       <article class="research-card">
-        <img src="assets/taxonomy-figure.png" alt="TODO: e.g. scatter plot of embedding distance vs taxonomic distance for animal names">
+        <img src="assets/taxonomy-figure.png" alt="Bars are 95% bootstrap intervals for embedding similarity vs taxonomic distance">
         <div class="research-body">
           <p class="project-meta">NLP · Word embeddings · Biology · Fall 2026</p>
-          <h3>TODO: Paper title (e.g. Do Language Models Think Like Taxonomists? Folk vs Scientific Taxonomy in Animal-Name Embeddings)</h3>
+          <h3> Do animal-name embeddings encode biology, everyday usage, or both? Folk vs Scientific Taxonomy in Animal-Name Embeddings</h3>
           <p class="finding">
-            <!-- TODO: the single most interesting finding, one sentence, plain language -->
+            Word2vec and BERT embeddings of animal names carry a little of both biological relatedness and everyday usage, and each effect holds after controlling for the other. Neither structure is measurably stronger and BERT’s raw advantage is not detectable after controlling for the other structure. 
           </p>
           <p>
-            <!-- TODO: 2–3 sentences: question, method (GloVe/word2vec, BERT, LLM embeddings vs taxonomic distance), why it matters -->
+            <em>Does a model think a starfish is a fish?</em>
+          </br>
+            Everyday language and biology sort animals differently. A starfish is not a fish, a bat is not a bird, and a hippopotamus is more closely related to a whale than to a horse (Nikaido et al., 1999). Language models learn from text people wrote, so their representations of animal names could follow the scientific tree, the everyday categories people use, or some mix of the two. This matters because embeddings are used as general-purpose representations of meaning, and knowing which kind of knowledge they absorb tells us when they can be trusted on questions where folk and scientific views disagree.
+            I used word embeddings from GloVe, word2vec, and BERT to represent animal names and compared their similarity to both folk and scientific taxonomic distances. This allowed me to assess how well the embeddings capture everyday usage versus biological relationships.
           </p>
           <div class="project-links">
             <a href="projects/taxonomy-paper.html">Summary</a>
             <a href="assets/Wilder_Taxonomy_Paper.pdf">Paper (PDF)</a>
-            <a href="https://github.com/Wilder407/TODO">Code</a>
-            <a href="assets/TODO-slides.pdf">Slides</a>
+            <a href="https://github.com/Wilder407/taxonomy_study">Code</a>
+            <a href="assets/Wilder_Taxonomy-slides.pdf">Slides</a>
           </div>
         </div>
       </article>
     </section>
 
     <!-- ===== ABOUT: short story, 1 paragraph ===== -->
-    <section id="about" class="container narrow">
+    <section id="about" class="container">
       <h2>About</h2>
       <p>
         <!-- TODO: biology degree → CBSA (Salesforce, ops, events) → CS post-bacc + Break Through Tech → why cancer detection -->
@@ -123,10 +125,39 @@
     <section id="skills" class="container">
       <h2>Skills</h2>
       <div class="skills-grid">
-        <div><h3>Machine Learning</h3><p>TODO</p></div>
-        <div><h3>Data &amp; Databases</h3><p>TODO</p></div>
-        <div><h3>Languages</h3><p>TODO</p></div>
-        <div><h3>Tools &amp; Platforms</h3><p>TODO</p></div>
+        <div><h3>Machine Learning</h3><p><ul>
+            <li>Predictive modeling</li>
+            <li>EDA</li>
+            <li>Feature engineering</li>
+            <li>Model selection and evaluation</li>
+            <li>Computer Vision</li>
+            <li>API integration</li>
+            <li>RAG</li>
+          </ul>
+        </ul></p></div>
+        <div><h3>Data, Analytics &amp; Databases</h3><p><ul>
+            <li>Data Cleaning</li>
+            <li>Data Visualization/Tableau</li>
+            <li>pandas, NumPy, scikit-learn, SciPy</li>
+            <li>Excel</li>
+            <li>GeoSpatial Imagery</li>
+            <li>Image segmentation</li>
+        </ul></p></div>
+        <div><h3>Languages</h3><p><ul>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>SQL (MySQL)</li>
+            <li>regex</li>
+          </ul></p></div>
+        <div><h3>Tools &amp; Platforms</h3><p>
+          <ul>
+            <li>Flask</li>
+            <li>Streamlit</li>
+            <li>Git</li>
+            <li>Salesforce</li>
+        </ul></p></div>
       </div>
     </section>
 
@@ -134,14 +165,14 @@
     <section id="contact" class="container narrow">
       <h2>Contact</h2>
       <p>Open to Summer 2027 internships in ML, data science, and program management.</p>
-      <p><a href="mailto:TODO@email.com">TODO@email.com</a> · <a href="https://www.linkedin.com/in/TODO">LinkedIn</a></p>
+      <p><a href="mailto:lisa.wilder.dev.com">lisa.wilder.dev@gmail.com</a> · <a href="https://www.linkedin.com/in/lisa-wilder-dev">LinkedIn</a></p>
     </section>
 
   </main>
 
   <footer class="site-footer container">
     <!-- Shows you built it -->
-    <p>Designed and built by Lisa Wilder with HTML and CSS. <a href="https://github.com/Wilder407/TODO">View source</a>.</p>
+    <p>Designed and built by Lisa Wilder with HTML and CSS. <a href="https://github.com/Wilder407/Wilder407.github.io">View source</a>.</p>
   </footer>
 
 </body>
